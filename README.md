@@ -60,7 +60,7 @@ I combine strong algorithmic thinking with practical development experience and 
 - Linux
 - AWS
 
---
+---
 
 ## 🚀 Featured Projects
 
